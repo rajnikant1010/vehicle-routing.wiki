@@ -16,7 +16,15 @@ External packages used:
 * Turtlebot (Vehicle communication with ROS)
 
 Running the code:
-1. roscore
-2. roslaunch astra_launch astra.launch
-3. roslaunch turtlebot_bringup minimal.launch
-4. roslaunch ar_track_alvar
+
+A. Execution of launch files:
+   1. roslaunch astra_launch astra*.launch (depending upon the setup, it's either astra.launch for single 
+      camera, or astra1 astra2, etc. for multi camera setup. Multiple such files might be needed to be 
+      launched depending upon multi camera setup)
+   2. roslaunch turtlebot_bringup minimal.launch
+   3. roslaunch ar_track_alvar pr2_bundle* (choose the appropriate launch file depending upon setup)
+   4. Launch MOCAP if needed (we are using vrpn client ros)
+
+B. Steps to run the estimation and routing algorithms:
+   Either modify and run the ekf_turtle_bot.launch file, OR perform rosrun on the following in the specified order:
+   1. 
