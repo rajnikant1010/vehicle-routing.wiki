@@ -8,7 +8,7 @@
 
 3. Hardware video as recorded from the vehicle:
    
-   Link:
+   Link: https://www.youtube.com/watch?v=0BIwz3qxhaw&feature=youtu.be
 
 *  Additional Hardware video (earlier experiments)
    1. Description: Single Vehicle Routing using Barcodes as Landmarks
