@@ -6,7 +6,7 @@
    
    Link: https://www.youtube.com/watch?v=6z4dlYd7Rc4
 
-3. Hardware video as recorded from the vehicle:
+3. Hardware run as seen from the vehicle
    
    Link: https://www.youtube.com/watch?v=0BIwz3qxhaw&feature=youtu.be
 
