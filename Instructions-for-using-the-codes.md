@@ -26,5 +26,10 @@ A. Execution of launch files:
    4. Launch MOCAP if needed (we are using vrpn client ros)
 
 B. Steps to run the estimation and routing algorithms:
-   Either modify and run the ekf_turtle_bot.launch file, OR perform rosrun on the following in the specified order:
-   1. 
+   Either modify and run the ekf_turtle_bot.launch file, OR perform rosrun on the following in the 
+   specified order:
+   1. param_bot.py (modify waypoints and LMs according to need)
+   2. range_ar_tag.py (for actual sensors) or sensors.py (for simulated sensors or combination of actual 
+      and simulated sensors)
+   3. ekf_bot.py
+   4. wp_ctrl_bot.py
